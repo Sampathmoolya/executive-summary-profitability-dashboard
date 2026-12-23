@@ -12,7 +12,7 @@ This is a hands-on learning project created to strengthen practical Microsoft Ex
 
 ## Dashboard Preview
 
-![Executive Summary & Profitability Dashboard](Executive%20Summary%20and%20Profitability%20dashboard.png)
+![Executive Summary & Profitability Dashboard](Executive%20summary%20and%20profitability%20dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 
